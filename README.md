@@ -47,3 +47,5 @@ daily log of what i'm learning while building towards a cloud infrastructure rol
 - **2026-11-22** : finished my linux-networking-lab: documented 30+ commands with when-to-use context and wrote the README. 8 of 8 deliverables done: Ubuntu VM on KVM, Nginx static site, key-only SSH, UFW firewall, monitoring script with email alerts, systemd service with cron, command docs, and a network diagram.
 - 2026-11-23: added HTTPS to my Nginx server with a self-signed certificate: generated a key and cert with openssl, opened port 443 in UFW, and verified the TLS handshake with curl -v. the TLS layer in my network diagram is now real.
 2026-11-25: finished and polished my linux-networking-lab: 8 of 8 deliverables done. an Ubuntu VM on KVM running Nginx with HTTPS, key-only SSH, a UFW firewall, a monitoring script with email alerts run by systemd and cron, 30+ documented commands, and a network diagram of DNS, TCP, TLS and HTTP
+
+I'll be taking a short break from posting and project work to focus on my end-semester examinations. I'll be back with new updates once they're done.
